@@ -1,0 +1,24 @@
+{
+  "task_id": "demo-task-001",
+  "version": "1.0",
+  "type": "synthetic_vcf",
+  "input": {
+    "read1_fastq": "data/read_1.fq",
+    "read2_fastq": "data/read_2.fq"
+  },
+  "output_spec": {
+    "format": "vcf",
+    "required_fields": [
+      "CHROM",
+      "POS",
+      "REF",
+      "ALT"
+    ]
+  },
+  "genome_context": {
+    "chromosome": "10",
+    "region": "chr10:1000000-1100000",
+    "gene": "CYP2C9"
+  },
+  "expected_variant_count": 42
+}
